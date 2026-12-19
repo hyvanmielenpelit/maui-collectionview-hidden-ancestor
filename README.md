@@ -31,4 +31,11 @@ Filled with 300 items while hidden: rows created 0, bound 0; the UI thread was f
 1 s after showing: rows created 7, bound 7
 ```
 
-iOS: see the issue.
+iOS 27.2.1, iPhone 11 (`iPhone12,1`), Release (the bug: every item is created while the parent is hidden):
+
+```text
+Laid out while visible: list 335x300, rows created 0
+Filled with 300 items while hidden: rows created 300, bound 300; the UI thread was free again after 911 ms
+1 s later, still hidden: rows created 300, bound 300
+1 s after showing: rows created 300, bound 300
+```
