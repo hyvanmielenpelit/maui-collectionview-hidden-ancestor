@@ -4,6 +4,8 @@ A minimal reproduction for .NET MAUI 11.0.20 (`Microsoft.Maui.Controls` 11.0.20,
 
 On iOS, a `CollectionView` that has been laid out once and is then filled while one of its ancestors is hidden creates a view for every item at once. On Android it creates none until the parent is shown again.
 
+Reported as https://github.com/dotnet/maui/issues/42081. It seems to be fixed on `main` by https://github.com/dotnet/maui/pull/41501, which is not in .NET 11 yet.
+
 The project is the stock `dotnet new maui` template. Only these files changed:
 
 - `CollectionViewHiddenAncestor/MainPage.xaml` and `MainPage.xaml.cs`: the test.
