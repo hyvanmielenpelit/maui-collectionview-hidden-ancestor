@@ -1,0 +1,11 @@
+﻿<ContentPage x:Class="CollectionViewHiddenAncestor.MainPage">
+
+    <Grid RowDefinitions="Auto,*" Padding="20" RowSpacing="12">
+        <Label x:Name="StatusLabel" Grid.Row="0" Text="Running..." />
+        <!-- The container that is hidden before the list is filled -->
+        <ContentView x:Name="Panel" Grid.Row="1">
+            <CollectionView x:Name="List" HeightRequest="300" VerticalOptions="Start" />
+        </ContentView>
+    </Grid>
+
+</ContentPage>
